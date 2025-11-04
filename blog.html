@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Blog & Actualités - ÉMERGENCE ACADÉMIQUE</title>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">📚 ÉMERGENCE ACADÉMIQUE</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="prepas.html">Prépas Concours</a></li>
+                <li><a href="repetition.html">Cours de Répétitions</a></li>
+                <li><a href="orientation.html">Orientation</a></li>
+                <li><a href="formation.html">Formation en TIC</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contacts.html">Contact</a></li>
+                <li><a href="admi.html">Administration</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>📰 Blog & Actualités</h1>
+        <p>Conseils, astuces et actualités pour réussir vos études</p>
+    </section>
+
+    <div class="container">
+        <div class="search-section">
+            <div class="search-bar">
+                <input type="text" class="search-input" id="searchInput" placeholder="🔍 Rechercher un article...">
+            </div>
+            <div class="categories-filter">
+                <button class="category-btn active" data-category="all">Tous</button>
+                <button class="category-btn" data-category="Concours">Concours</button>
+                <button class="category-btn" data-category="Orientation">Orientation</button>
+                <button class="category-btn" data-category="Conseils">Conseils</button>
+                <button class="category-btn" data-category="Actualités">Actualités</button>
+                <button class="category-btn" data-category="Témoignages">Témoignages</button>
+            </div>
+        </div>
+
+        <div class="featured-article">
+            <div class="featured-image">🎓</div>
+            <div class="featured-content">
+                <span class="featured-badge">⭐ Article en vedette</span>
+                <h2>Comment Réussir son Concours d'Entrée en Grande École</h2>
+                <div class="article-meta">
+                    <span>📅 28 Oct 2024</span>
+                    <span>👤 Équipe ÉMERGENCE</span>
+                    <span>⏱️ 5 min</span>
+                </div>
+                <p class="featured-excerpt">
+                    Découvrez nos 10 conseils essentiels pour maximiser vos chances de réussite aux concours des grandes écoles. 
+                    De la préparation mentale à l'organisation du travail, nous vous livrons toutes les clés du succès basées sur 
+                    l'expérience de nos anciens étudiants qui ont brillamment réussi leurs concours.
+                </p>
+                <button class="read-more-btn" onclick="alert('Article complet à venir')">Lire l'article complet →</button>
+            </div>
+        </div>
+
+        <h2 style="color: #0044cc; font-size: 2rem; margin: 3rem 0 1.5rem;">📚 Derniers Articles</h2>
+        <div class="articles-grid" id="articlesGrid"></div>
+
+        <div class="sidebar">
+            <h3>📌 Articles Populaires</h3>
+            <ul class="recent-posts">
+                <li class="recent-post-item">
+                    <div class="recent-post-title">Top 5 des écoles d'ingénieurs au Cameroun</div>
+                    <div class="recent-post-date">📅 25 Oct 2024</div>
+                </li>
+                <li class="recent-post-item">
+                    <div class="recent-post-title">Orientation: Comment choisir sa filière?</div>
+                    <div class="recent-post-date">📅 20 Oct 2024</div>
+                </li>
+                <li class="recent-post-item">
+                    <div class="recent-post-title">Calendrier des concours 2025</div>
+                    <div class="recent-post-date">📅 15 Oct 2024</div>
+                </li>
+                <li class="recent-post-item">
+                    <div class="recent-post-title">Témoignage: De la Terminale à Polytechnique</div>
+                    <div class="recent-post-date">📅 10 Oct 2024</div>
+                </li>
+            </ul>
+
+            <h3 style="margin-top: 2rem;">🏷️ Tags Populaires</h3>
+            <div class="tags-cloud">
+                <span class="tag">Concours</span>
+                <span class="tag">Orientation</span>
+                <span class="tag">BAC</span>
+                <span class="tag">Grandes Écoles</span>
+                <span class="tag">Conseils</span>
+                <span class="tag">Révisions</span>
+                <span class="tag">Motivation</span>
+                <span class="tag">Méthodologie</span>
+            </div>
+        </div>
+
+        <div class="newsletter-section">
+            <h3>📧 Newsletter</h3>
+            <p>Recevez nos meilleurs conseils et actualités directement dans votre boîte mail</p>
+            <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+                <input type="email" class="newsletter-input" placeholder="Votre email..." required>
+                <button type="submit" class="newsletter-btn">S'abonner</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 ÉMERGENCE ACADÉMIQUE. Tous droits réservés.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

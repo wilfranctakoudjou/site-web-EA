@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Admin Dashboard - ÉMERGENCE ACADÉMIQUE</title>
+</head>
+<body>
+    <!-- Login Screen -->
+    <div class="login-container" id="loginScreen">
+        <div class="login-box">
+            <div class="login-header">
+                <h1>📚 ÉMERGENCE</h1>
+                <p style="color: #666;">Tableau de Bord Administrateur</p>
+            </div>
+            <form onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label>Nom d'utilisateur</label>
+                    <input type="text" id="username" required placeholder="admin">
+                </div>
+                <div class="form-group">
+                    <label>Mot de passe</label>
+                    <input type="password" id="password" required placeholder="••••••••">
+                </div>
+                <button type="submit" class="login-btn">🔐 Se Connecter</button>
+                <p style="margin-top: 1rem; text-align: center; color: #999; font-size: 0.9rem;">
+                    Demo: admin / admin123
+                </p>
+            </form>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="index.html" style="color: #0044cc; text-decoration: none;">← Retour au site</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="dashboard" id="dashboardScreen" style="display: none;">
+        <div class="header">
+            <h1>📊 Tableau de Bord</h1>
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <a href="index.html" class="btn btn-secondary" style="text-decoration: none;">🏠 Retour au site</a>
+                <button class="logout-btn" onclick="logout()">🚪 Déconnexion</button>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <nav class="sidebar">
+                <ul class="sidebar-menu">
+                    <li class="active" onclick="showSection('overview')">📊 Vue d'ensemble</li>
+                    <li onclick="showSection('students')">👨‍🎓 Étudiants</li>
+                    <li onclick="showSection('schools')">🏫 Écoles</li>
+                    <li onclick="showSection('courses')">📚 Cours</li>
+                    <li onclick="showSection('formations')">💻 Formations TIC</li>
+                    <li onclick="showSection('blog')">📰 Blog</li>
+                    <li onclick="showSection('settings')">⚙️ Paramètres</li>
+                </ul>
+            </nav>
+
+            <div class="content-area">
+                <!-- Overview Section -->
+                <div id="overview" class="content-section">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">👨‍🎓</div>
+                            <div class="stat-info">
+                                <h3>487</h3>
+                                <p>Étudiants Inscrits</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🏫</div>
+                            <div class="stat-info">
+                                <h3>50</h3>
+                                <p>Écoles Partenaires</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">📚</div>
+                            <div class="stat-info">
+                                <h3>32</h3>
+                                <p>Cours Actifs</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">💰</div>
+                            <div class="stat-info">
+                                <h3>24.5M</h3>
+                                <p>Revenus (FCFA)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-header">
+                            <h2>📈 Inscriptions Récentes</h2>
+                        </div>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Nom</th>
+                                    <th>Formation</th>
+                                    <th>Statut</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>03 Nov 2024</td>
+                                    <td>Marie KAMGA</td>
+                                    <td>Prépa ENSP</td>
+                                    <td><span class="badge badge-success">Confirmé</span></td>
+                                    <td class="action-btns">
+                                        <button class="btn-icon btn-view">👁️</button>
+                                        <button class="btn-icon btn-edit">✏️</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>03 Nov 2024</td>
+                                    <td>Jean TABE</td>
+                                    <td>Cours Maths Terminale</td>
+                                    <td><span class="badge badge-warning">En attente</span></td>
+                                    <td class="action-btns">
+                                        <button class="btn-icon btn-view">👁️</button>
+                                        <button class="btn-icon btn-edit">✏️</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>02 Nov 2024</td>
+                                    <td>Sophie NJOYA</td>
+                                    <td>Formation Web</td>
+                                    <td><span class="badge badge-success">Confirmé</span></td>
+                                    <td class="action-btns">
+                                        <button class="btn-icon btn-view">👁️</button>
+                                        <button class="btn-icon btn-edit">✏️</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>02 Nov 2024</td>
+                                    <td>Paul FOTSO</td>
+                                    <td>Orientation</td>
+                                    <td><span class="badge badge-info">Traité</span></td>
+                                    <td class="action-btns">
+                                        <button class="btn-icon btn-view">👁️</button>
+                                        <button class="btn-icon btn-edit">✏️</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>01 Nov 2024</td>
+                                    <td>Claire MBIDA</td>
+                                    <td>Prépa Médecine</td>
+                                    <td><span class="badge badge-success">Confirmé</span></td>
+                                    <td class="action-btns">
+                                        <button class="btn-icon btn-view">👁️</button>
+                                        <button class="btn-icon btn-edit">✏️</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="section">
+                        <div class="section-header">
+                            <h2>📊 Statistiques du Mois</h2>
+                        </div>
+                        <div class="chart-container">
+                            <div style="text-align: center; color: #666;">
+                                <p style="font-size: 4rem; margin-bottom: 1rem;">📈</p>
+                                <p>Graphiques disponibles avec Chart.js</p>
+                                <p style="font-size: 0.9rem; margin-top: 0.5rem;">Inscriptions: +23% | Revenus: +18%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Students Section -->
+                <div id="students" class="content-section" style="display: none;">
+                    <div class="section">
+                        <div class="section-header">
+                            <h2>👨‍🎓 Gestion des Étudiants</h2>
+                            <button class="btn-add" onclick="alert('Ajouter un étudiant')">➕ Ajouter</button>
+                        </div>
+                        <p style="color: #666; margin-bottom: 2rem;">Total: 487 étudiants inscrits</p>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Nom Complet</th>
+                                    <th>Email</th>
+                                    <th>Téléphone</th>
+                                    <th>Formation</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#001</td>
+                                    <td>Marie KAMGA</td>
+                                    <td>marie.k@email.cm</td>
+                                    <td>+237 6XX XX XX XX</td>
+                                    <td>Prépa ENSP</td>
+                                    <td class="action-btns">
+                                        <button class="btn-icon btn-view">👁️</button>
+                                        <button class="btn-icon btn-edit">✏️</button>
+                                        <button class="btn-icon btn-delete">🗑️</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Schools Section -->
+                <div id="schools" class="content-section" style="display: none;">
+                    <div class="section">
+                        <div class="section-header">
+                            <h2>🏫 Gestion des Écoles Partenaires</h2>
+                            <button class="btn-add" onclick="alert('Ajouter une école')">➕ Ajouter</button>
+                        </div>
+                        <p style="color: #666; margin-bottom: 2rem;">Total: 50 écoles partenaires</p>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Nom</th>
+                                    <th>Domaine</th>
+                                    <th>Localisation</th>
+                                    <th>Candidats</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>ENSP Yaoundé</td>
+                                    <td>Ingénierie</td>
+                                    <td>Yaoundé</td>
+                                    <td>45</td>
+                                    <td class="action-btns">
+                                        <button class="btn-icon btn-view">👁️</button>
+                                        <button class="btn-icon btn-edit">✏️</button>
+                                        <button class="btn-icon btn-delete">🗑️</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Courses Section -->
+                <div id="courses" class="content-section" style="display: none;">
+                    <div class="section">
+                        <div class="section-header">
+                            <h2>📚 Gestion des Cours de Répétitions</h2>
+                            <button class="btn-add" onclick="alert('Ajouter un cours')">➕ Ajouter</button>
+                        </div>
+                        <p style="color: #666; margin-bottom: 2rem;">32 cours actifs</p>
+                        <div style="padding: 3rem; text-align: center; color: #666;">
+                            <p style="font-size: 3rem; margin-bottom: 1rem;">📚</p>
+                            <p>Section de gestion des cours de répétitions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formations Section -->
+                <div id="formations" class="content-section" style="display: none;">
+                    <div class="section">
+                        <div class="section-header">
+                            <h2>💻 Gestion des Formations TIC</h2>
+                            <button class="btn-add">➕ Ajouter</button>
+                        </div>
+                        <p style="padding: 3rem; text-align: center; color: #666;">Section formations TIC</p>
+                    </div>
+                </div>
+
+                <!-- Blog Section -->
+                <div id="blog" class="content-section" style="display: none;">
+                    <div class="section">
+                        <div class="section-header">
+                            <h2>📰 Gestion du Blog</h2>
+                            <button class="btn-add">➕ Nouvel Article</button>
+                        </div>
+                        <p style="padding: 3rem; text-align: center; color: #666;">Section blog</p>
+                    </div>
+                </div>
+
+                <!-- Settings Section -->
+                <div id="settings" class="content-section" style="display: none;">
+                    <div class="section">
+                        <div class="section-header">
+                            <h2>⚙️ Paramètres</h2>
+                        </div>
+                        <p style="padding: 3rem; text-align: center; color: #666;">Configuration du système</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

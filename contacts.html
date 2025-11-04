@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Contact - ÉMERGENCE ACADÉMIQUE</title>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">📚 ÉMERGENCE ACADÉMIQUE</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="prepas.html">Prépas Concours</a></li>
+                <li><a href="repetition.html">Cours de Répétitions</a></li>
+                <li><a href="orientation.html">Orientation</a></li>
+                <li><a href="formation.html">Formation en TIC</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contacts.html">Contact</a></li>
+                <li><a href="admi.html">Administration</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>📞 Contactez-nous</h1>
+        <p>Nous sommes là pour répondre à toutes vos questions</p>
+    </section>
+
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info-section">
+                <h2 class="section-title">📍 Informations de Contact</h2>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <div class="info-icon">📧</div>
+                        <div class="info-content">
+                            <h3>Email</h3>
+                            <p>
+                                <a href="emergenceacademique9@gmail.com">emergenceacademique9@gmail.com</a><br>
+                                <a href="emergenceacademique9@gmail.com">emergenceacademique9@gmail.com</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">📱</div>
+                        <div class="info-content">
+                            <h3>Téléphone</h3>
+                            <p>
+                                +237 696864280 (Douala)<br>
+                                +237 676237260 (Yaoundé)
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">🏢</div>
+                        <div class="info-content">
+                            <h3>Adresse - Douala</h3>
+                            <p>
+                                Akwa, Boulevard de la Liberté<br>
+                                Face à la Poste Centrale<br>
+                                BP: 12345 Douala
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">🏛️</div>
+                        <div class="info-content">
+                            <h3>Adresse - Yaoundé</h3>
+                            <p>
+                                Bastos, Avenue Kennedy<br>
+                                Près de l'ambassade de France<br>
+                                BP: 54321 Yaoundé
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">💬</div>
+                        <div class="info-content">
+                            <h3>WhatsApp</h3>
+                            <p>
+                                Réponse rapide en moins de 1h<br>
+                                Service disponible 7j/7
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2 class="section-title">✉️ Envoyez-nous un Message</h2>
+                <form id="contactForm" onsubmit="handleSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">Prénom *</label>
+                            <input type="text" id="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Nom *</label>
+                            <input type="text" id="lastName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Téléphone *</label>
+                        <input type="tel" id="phone" required placeholder="+237...">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Sujet *</label>
+                        <select id="subject" required>
+                            <option value="">Sélectionnez un sujet</option>
+                            <option value="Information Prépas">Information sur les Prépas Concours</option>
+                            <option value="Inscription Cours">Inscription aux Cours de Répétitions</option>
+                            <option value="Orientation">Demande d'Orientation</option>
+                            <option value="Formations TIC">Formations TIC</option>
+                            <option value="Partenariat">Proposition de Partenariat</option>
+                            <option value="Autre">Autre demande</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" required placeholder="Décrivez votre demande en détail..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">📨 Envoyer le Message</button>
+
+                    <div class="success-message" id="successMessage">
+                        ✅ Votre message a été envoyé avec succès ! Nous vous répondrons dans les plus brefs délais.
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="social-section">
+            <h2 class="section-title">🌐 Rejoignez-nous sur les Réseaux</h2>
+            <p style="color: #666; margin-bottom: 1rem;">Contactez-nous directement via vos plateformes préférées</p>
+            <div class="social-buttons">
+                <a href="https://wa.me/237696864280" class="social-btn whatsapp-btn" target="_blank">
+                    💬 WhatsApp
+                </a>
+                <a href="mailto:info@emergenceacademique.cm" class="social-btn email-btn">
+                    📧 Email
+                </a>
+                <a href="tel:+237696864280" class="social-btn phone-btn">
+                    📞 Appeler
+                </a>
+            </div>
+        </div>
+
+        <div class="office-hours">
+            <h2 style="text-align: center; font-size: 2rem; margin-bottom: 0.5rem;">🕐 Horaires d'Ouverture</h2>
+            <p style="text-align: center; opacity: 0.9;">Nous sommes disponibles pour vous accueillir</p>
+            <div class="hours-grid">
+                <div class="hour-item">
+                    <h3>📅 Lundi - Vendredi</h3>
+                    <p>8h00 - 18h00</p>
+                </div>
+                <div class="hour-item">
+                    <h3>📅 Samedi</h3>
+                    <p>9h00 - 16h00</p>
+                </div>
+                <div class="hour-item">
+                    <h3>📅 Dimanche</h3>
+                    <p>Fermé</p>
+                </div>
+                <div class="hour-item">
+                    <h3>💬 WhatsApp</h3>
+                    <p>24/7 (réponse sous 2h)</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="map-section">
+            <h2 class="section-title">📍 Localisez-nous</h2>
+            <p style="color: #666; margin-bottom: 1rem;">Siège principal - Douala, Cameroun</p>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63716.12856380599!2d9.701061!3d4.050887!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x10610e3f0d00ffff%3A0x5a62a394a3e35a54!2sDouala%2C%20Cameroon!5e0!3m2!1sen!2s!4v1234567890"
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+
+        <div class="faq-section">
+            <h2 class="section-title">❓ Questions Fréquentes</h2>
+            <div class="faq-item">
+                <div class="faq-question">Comment puis-je m'inscrire à une prépa concours ?</div>
+                <div class="faq-answer">
+                    Vous pouvez vous inscrire directement en ligne via notre site, ou nous contacter par WhatsApp ou téléphone. Nos conseillers vous guideront dans le processus d'inscription.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Quels sont les modes de paiement acceptés ?</div>
+                <div class="faq-answer">
+                    Nous acceptons Orange Money, MTN Mobile Money, les virements bancaires et les paiements en espèces dans nos bureaux.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Puis-je bénéficier d'un conseil d'orientation gratuit ?</div>
+                <div class="faq-answer">
+                    Oui ! Le test d'orientation en ligne est gratuit. Pour un entretien personnalisé avec un conseiller, contactez-nous pour prendre rendez-vous.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Où se trouvent vos centres de formation ?</div>
+                <div class="faq-answer">
+                    Nous avons des centres à Douala (Akwa, Bonanjo) et Yaoundé (Bastos, Melen). Nous proposons également des cours en ligne pour toutes les régions du Cameroun.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Quel est le délai de réponse pour mes messages ?</div>
+                <div class="faq-answer">
+                    Nous répondons généralement dans les 2 heures pendant les heures ouvrables, et dans les 24 heures maximum les weekends et jours fériés.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 ÉMERGENCE ACADÉMIQUE. Tous droits réservés.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

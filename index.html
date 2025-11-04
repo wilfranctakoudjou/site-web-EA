@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÉMERGENCE ACADÉMIQUE - Préparation aux Concours & Orientation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">ÉMERGENCE ACADÉMIQUE</div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="prepas.html">Prépas Concours</a></li>
+                <li><a href="repetition.html">Cours de Répétitions</a></li>
+                <li><a href="orientation.html">Orientation</a></li>
+                <li><a href="formation.html">Formation en TIC</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contacts.html">Contact</a></li>
+                <li><a href="admi.html">Administration</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <h1>Votre Réussite, Notre Mission</h1>
+        <p>Préparation aux concours des grandes écoles • Orientation académique • Formations complémentaires • Cours de répétitions</p>
+        <div class="cta-buttons">
+            <a href="prepas.html" class="btn btn-primary">Découvrir nos Prépas</a>
+            <a href="contacts.html" class="btn btn-secondary">Nous Contacter</a>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Nos Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🎓</div>
+                    <h3>Prépas Concours</h3>
+                    <p>Préparation intensive aux concours d'entrée dans les 50 grandes écoles partenaires</p>
+                    <a href="prepas.html" class="btn btn-primary">En savoir plus</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📖</div>
+                    <h3>Cours de Répétitions</h3>
+                    <p>Accompagnement scolaire du collège à l'université avec des enseignants qualifiés</p>
+                    <a href="repetitions.html" class="btn btn-primary">Découvrir</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧭</div>
+                    <h3>Orientation Académique</h3>
+                    <p>Conseils personnalisés pour choisir la filière et l'école qui vous correspondent</p>
+                    <a href="orientation.html" class="btn btn-primary">S'orienter</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Formations TIC</h3>
+                    <p>Bureautique, développement web, robotique et technologies numériques</p>
+                    <a href="formations.html" class="btn btn-primary">Explorer</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h3>50+</h3>
+                <p>Écoles Partenaires</p>
+            </div>
+            <div class="stat-item">
+                <h3>500+</h3>
+                <p>Étudiants Accompagnés</p>
+            </div>
+            <div class="stat-item">
+                <h3>85%</h3>
+                <p>Taux de Réussite</p>
+            </div>
+            <div class="stat-item">
+                <h3>10+</h3>
+                <p>Ans d'Expérience</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Témoignages</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial active">
+                    <p class="testimonial-text">"Grâce à ÉMERGENCE ACADÉMIQUE, j'ai réussi mon concours d'entrée à Polytechnique. L'accompagnement était exceptionnel et les formateurs très compétents."</p>
+                    <p class="testimonial-author">- Marie K., Étudiante en Génie Civil</p>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"Les cours de répétitions m'ont permis de renforcer mes bases en mathématiques et physique. J'ai eu mon bac avec mention bien!"</p>
+                    <p class="testimonial-author">- Jean-Paul M., Bachelier Série C</p>
+                </div>
+                <div class="testimonial">
+                    <p class="testimonial-text">"L'orientation académique m'a aidé à choisir la bonne école de commerce. Aujourd'hui, je suis épanoui dans mes études."</p>
+                    <p class="testimonial-author">- Sandrine T., Étudiante en Commerce</p>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <span class="slider-dot active" onclick="showTestimonial(0)"></span>
+                <span class="slider-dot" onclick="showTestimonial(1)"></span>
+                <span class="slider-dot" onclick="showTestimonial(2)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contactez-nous</h2>
+            <div class="contact-content">
+                <p>Nous sommes là pour répondre à toutes vos questions et vous accompagner dans votre réussite académique.</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span>📧</span>
+                        <span>info@emergenceacademique.cm</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>📍</span>
+                        <span>Douala, Cameroun</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>⏰</span>
+                        <span>Lun - Sam: 8h - 18h</span>
+                    </div>
+                </div>
+                <a href="https://wa.me/237696864280" class="whatsapp-btn" target="_blank">
+                    💬 Contactez-nous sur WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 ÉMERGENCE ACADÉMIQUE. Tous droits réservés.</p>
+        <p>Votre succès académique est notre priorité</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

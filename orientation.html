@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Orientation Académique - ÉMERGENCE ACADÉMIQUE</title>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="logo">📚 ÉMERGENCE ACADÉMIQUE</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="prepas.html">Prépas Concours</a></li>
+                <li><a href="repetition.html">Cours de Répétitions</a></li>
+                <li><a href="orientation.html">Orientation</a></li>
+                <li><a href="formation.html">Formation en TIC</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contacts.html">Contact</a></li>
+                <li><a href="admi.html">Administration</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>🧭 Orientation Académique</h1>
+        <p>Trouvez la filière et l'école qui vous correspondent vraiment</p>
+    </section>
+
+    <div class="container">
+        <div class="intro-section" id="introSection">
+            <h2>🎯 Découvrez Votre Voie</h2>
+            <p>Répondez à notre questionnaire personnalisé pour découvrir les écoles et filières qui correspondent le mieux à votre profil, vos intérêts et vos aspirations.</p>
+            <p><strong>Durée:</strong> 5-7 minutes • <strong>Questions:</strong> 10</p>
+            <button class="start-btn" onclick="startQuiz()">🚀 Commencer le Test</button>
+        </div>
+
+        <div class="quiz-container" id="quizContainer">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressBar"></div>
+            </div>
+
+            <div id="questionsContainer"></div>
+
+            <div class="quiz-nav">
+                <button class="btn btn-secondary" id="prevBtn" onclick="previousQuestion()" style="display: none;">← Précédent</button>
+                <button class="btn btn-primary" id="nextBtn" onclick="nextQuestion()" disabled>Suivant →</button>
+            </div>
+        </div>
+
+        <div class="results-section" id="resultsSection">
+            <div class="results-header">
+                <h2>🎉 Vos Résultats</h2>
+                <div id="profileResult"></div>
+            </div>
+            <div id="recommendationsContainer"></div>
+            <div class="contact-counselor">
+                <h3>💬 Besoin de Conseils Personnalisés?</h3>
+                <p>Discutez avec l'un de nos conseillers d'orientation</p>
+                <a href="https://wa.me/237696864280?text=Bonjour, j'ai terminé le test d'orientation et j'aimerais en discuter" class="whatsapp-btn" target="_blank">Contacter un Conseiller</a>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <button class="btn btn-primary" onclick="resetQuiz()">🔄 Refaire le Test</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 ÉMERGENCE ACADÉMIQUE. Tous droits réservés.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
